@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Baby Blue Romper",
+    "category": "Clothes",
+    "image": "👕",
+    "price": 12.99,
+    "oldPrice": 18.99,
+    "age": "0-6m",
+    "rating": 4.8
+  },
+  {
+    "name": "Soft Teddy Toy",
+    "category": "Toys",
+    "image": "🧸",
+    "price": 8.5,
+    "oldPrice": 12.0,
+    "age": "6-12m",
+    "rating": 4.7
+  },
+  {
+    "name": "Premium Diapers",
+    "category": "Diapers",
+    "image": "🍼",
+    "price": 15.99,
+    "oldPrice": 20.99,
+    "age": "0-6m",
+    "rating": 4.9
+  },
+  {
+    "name": "Baby Stroller",
+    "category": "Strollers",
+    "image": "👶",
+    "price": 89.99,
+    "oldPrice": 120.0,
+    "age": "1-2y",
+    "rating": 4.6
+  }
+]

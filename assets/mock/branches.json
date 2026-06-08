@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Baby Store - Downtown",
+    "address": "12 Norodom Blvd, Phnom Penh",
+    "distanceKm": 1.2,
+    "inStock": true
+  },
+  {
+    "name": "Baby Store - Toul Kork",
+    "address": "88 St 289, Phnom Penh",
+    "distanceKm": 3.6,
+    "inStock": true
+  },
+  {
+    "name": "Baby Store - Sen Sok",
+    "address": "Aeon Mall 2, Phnom Penh",
+    "distanceKm": 7.4,
+    "inStock": false
+  }
+]
